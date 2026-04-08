@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.js.map
+*.d.ts
+!src/**/*.d.ts
+.env
+*.db
+*.sqlite
+data/
+.DS_Store
+Thumbs.db

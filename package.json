@@ -1,0 +1,52 @@
+{
+  "name": "uniwire",
+  "version": "1.0.0",
+  "description": "Universal Wire Protocol Proxy — One protocol to connect them all. Use psql to query MongoDB, Redis, MySQL, SQLite, and more.",
+  "main": "dist/index.js",
+  "bin": {
+    "uniwire": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/cli.ts -- start",
+    "start": "tsx src/cli.ts start",
+    "check": "tsx src/cli.ts check",
+    "test": "tsx test/unit.test.ts",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "postgresql",
+    "wire-protocol",
+    "proxy",
+    "mongodb",
+    "redis",
+    "mysql",
+    "sqlite",
+    "database",
+    "universal",
+    "sql"
+  ],
+  "author": "Balavignesh",
+  "license": "MIT",
+  "dependencies": {
+    "sql.js": "^1.11.0",
+    "commander": "^13.1.0",
+    "ioredis": "^5.6.0",
+    "js-yaml": "^4.1.0",
+    "mongodb": "^6.13.0",
+    "mysql2": "^3.12.0",
+    "node-sql-parser": "^5.3.6",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.12.0",
+    "@types/pg": "^8.11.11",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,52 @@
+# UniWire Configuration
+# Backend databases that UniWire can proxy to
+
+server:
+  host: 0.0.0.0
+  port: 5433
+  max_connections: 100
+
+# Default backend when client connects without specifying a database
+default_backend: demo_sqlite
+
+# Logging
+logging:
+  level: info  # debug | info | warn | error
+  pretty: true
+
+# Backend definitions
+backends:
+  # SQLite — zero-config, great for demos
+  demo_sqlite:
+    type: sqlite
+    path: ./data/demo.db
+
+  # MongoDB — the star demo
+  # my_mongo:
+  #   type: mongodb
+  #   uri: mongodb://localhost:27017
+  #   database: myapp
+
+  # Redis — key-value via SQL
+  # my_redis:
+  #   type: redis
+  #   host: localhost
+  #   port: 6379
+
+  # MySQL — protocol translation
+  # my_mysql:
+  #   type: mysql
+  #   host: localhost
+  #   port: 3306
+  #   user: root
+  #   password: secret
+  #   database: myapp
+
+  # PostgreSQL — proxy pass-through
+  # my_pg:
+  #   type: postgresql
+  #   host: localhost
+  #   port: 5432
+  #   user: postgres
+  #   password: secret
+  #   database: myapp
